@@ -49,8 +49,7 @@ llanquihuetourapp26
 - Registrar distintos tipos de servicios turísticos.
 - Almacenar la información en objetos.
 - Mostrar todos los servicios registrados.
-- Realizar consultas y filtros sobre los servicios.
-- Aplicar conceptos de herencia, encapsulamiento y polimorfismo.
+- Aplicar conceptos de herencia.
 
 ---
 
@@ -75,15 +74,8 @@ Se encarga de gestionar la información y administración de los servicios turí
 
 ## ▶️ Ejecución
 
-1. Clonar el repositorio:
 
-```bash
-git clone https://github.com/usuario/llanquihuetourapp26.git
-```
-
-2. Abrir el proyecto en NetBeans.
-
-3. Ejecutar la clase:
+1. Ejecutar la clase:
 
 ```java
 Main.java
