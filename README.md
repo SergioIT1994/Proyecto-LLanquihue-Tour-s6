@@ -10,7 +10,7 @@ El sistema permite registrar y gestionar distintos servicios turísticos ofrecid
 - 🏛️ Excursiones Culturales
 - 🍽️ Rutas Gastronómicas
 
-La información de los servicios es cargada desde un archivo de texto (`Informacion.txt`) y almacenada en objetos para su posterior procesamiento.
+La información de los servicios es almacenada en objetos y procesada para mostrar los servicios registrados y realizar consultas específicas.
 
 ---
 
@@ -30,9 +30,7 @@ llanquihuetourapp26
 │   │   └── RutaGastronomica.java
 │   │
 │   └── ui
-│       └── main.java
-│
-└── Informacion.txt
+│       └── Main.java
 ```
 
 ---
@@ -42,28 +40,27 @@ llanquihuetourapp26
 - Java
 - NetBeans IDE
 - Programación Orientada a Objetos (POO)
-- Colecciones (`ArrayList`)
-- Lectura de archivos (`File` y `Scanner`)
+- Manejo de archivos y datos.
 
 ---
 
 ## ⚙️ Funcionalidades
 
-- Cargar servicios turísticos desde un archivo de texto.
+- Registrar distintos tipos de servicios turísticos.
 - Almacenar la información en objetos.
 - Mostrar todos los servicios registrados.
-- Filtrar servicios según criterios definidos.
-- Utilizar herencia y polimorfismo para representar distintos tipos de servicios.
+- Realizar consultas y filtros sobre los servicios.
+- Aplicar conceptos de herencia, encapsulamiento y polimorfismo.
 
 ---
 
 ## 📋 Clases Principales
 
 ### ServicioTuristico
-Clase base que contiene la información común de todos los servicios.
+Clase base que contiene la información común de todos los servicios turísticos.
 
 ### PaseoLacustre
-Representa los paseos en embarcaciones por el lago.
+Representa los paseos realizados en embarcaciones por el lago.
 
 ### ExcursionCultural
 Representa las excursiones a lugares históricos y culturales.
@@ -72,19 +69,7 @@ Representa las excursiones a lugares históricos y culturales.
 Representa las rutas enfocadas en la gastronomía local.
 
 ### GestorServicios
-Se encarga de cargar la información desde el archivo y gestionar los servicios.
-
----
-
-## 📄 Formato del Archivo `Informacion.txt`
-
-Ejemplo:
-
-```txt
-PL;Navegación por el Lago Llanquihue;4;Catamarán
-EC;Museo Colonial Alemán;3;Frutillar
-RG;Ruta Sabores del Sur;5;Puerto Varas
-```
+Se encarga de gestionar la información y administración de los servicios turísticos.
 
 ---
 
@@ -98,12 +83,10 @@ git clone https://github.com/usuario/llanquihuetourapp26.git
 
 2. Abrir el proyecto en NetBeans.
 
-3. Verificar que el archivo `Informacion.txt` se encuentre en la raíz del proyecto.
-
-4. Ejecutar la clase:
+3. Ejecutar la clase:
 
 ```java
-main.java
+Main.java
 ```
 
 ---
